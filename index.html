@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Ethiopia – Somali Region Cultural Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">
+    <span class="logo-star">☽</span>
+    <span>Ogaden Gaar</span>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#" class="nav-link active" data-section="home">🏠 Home</a></li>
+    <li><a href="#" class="nav-link" data-section="culture">🏛️ Culture</a></li>
+    <li><a href="#" class="nav-link" data-section="clothing">👘 Clothing</a></li>
+    <li><a href="#" class="nav-link" data-section="food">🍽️ Food</a></li>
+    <li><a href="#" class="nav-link" data-section="music">🎵 Music</a></li>
+    <li><a href="#" class="nav-link" data-section="places">📍 Places</a></li>
+    <li><a href="#" class="nav-link" data-section="gallery">🖼️ Gallery</a></li>
+    <li><a href="#" class="nav-link" data-section="quiz">🧠 Quiz</a></li>
+    <li><a href="#" class="nav-link" data-section="about">ℹ️ About</a></li>
+  </ul>
+  <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">🌙</button>
+</nav>
+
+<!-- ===== HOME SECTION ===== -->
+<section class="section active" id="section-home">
+  <div class="hero-bg">
+    <!-- documentary.mp4 as background video -->
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="videos/documentary.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-pattern"></div>
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">🇪🇹 Ethiopia · Somali Region</p>
+    <h1 class="hero-title">
+      <span class="line">Explore the</span>
+      <span class="line accent">Soul of Ogaden</span>
+    </h1>
+    <p class="hero-subtitle">
+      Journey through ancient traditions, vibrant culture, and breathtaking landscapes
+      of Ethiopia's Somali Region — where heritage lives in every grain of sand.
+    </p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="navigateTo('culture')">Begin the Journey</button>
+      <button class="btn-ghost" onclick="navigateTo('places')">Explore Places</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Centuries of History</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">5M+</span><span class="stat-label">Proud People</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">3</span><span class="stat-label">Major Cities</span></div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator"><div class="scroll-dot"></div></div>
+
+  <!-- Persistent background music control -->
+  <div class="audio-control" id="audioControl">
+    <button class="audio-btn" id="audioBtn" title="Toggle background music">
+      <span class="audio-icon">🔇</span>
+      <span class="audio-label">Music</span>
+    </button>
+    <!-- Arabian Nights ambient background -->
+    <audio id="bgMusic" loop>
+      <source src="audio/Arabian Nights Instrumental but my favorite part is looped  Arabian Nights Desert Vibes version.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+</section>
+
+<!-- ===== CULTURE SECTION ===== -->
+<section class="section" id="section-culture">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-eyebrow">Heritage & Identity</p>
+      <h2 class="section-title">Culture & Traditions</h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="culture-grid">
+      <div class="culture-card" data-aos="fade-up">
+        <div class="culture-card-img">
+          <img src="images/cultural gathering.jpg" alt="Somali Cultural Gathering" />
+          <div class="card-overlay"></div>
+        </div>
+        <div class="culture-card-body">
+          <h3>Xeer – Customary Law</h3>
+          <p>The Somali people of the Ogaden follow Xeer, an ancient oral customary law passed down through generations. It governs conflict resolution, property rights, and social obligations — creating a self-regulating society built on honor and mutual respect.</p>
+        </div>
+      </div>
+
+      <div class="culture-card" data-aos="fade-up" style="--delay:0.15s">
+        <div class="culture-card-img">
+          <img src="images/poats.jpg" alt="Somali Oral Poetry" />
+          <div class="card-overlay"></div>
+        </div>
+        <div class="culture-card-body">
+          <h3>Oral Poetry – Maanso</h3>
+          <p>Poetry is the lifeblood of Somali culture. Known as "the nation of poets," the people of the Ogaden use Maanso (oral poetry) to preserve history, settle disputes, and express love. A skilled poet commands tremendous respect.</p>
+        </div>
+      </div>
+
+      <div class="culture-card" data-aos="fade-up" style="--delay:0.3s">
+        <div class="culture-card-img">
+          <img src="images/Somali nomads camels Ethiopia.jpg" alt="Nomadic Life" />
+          <div class="card-overlay"></div>
+        </div>
+        <div class="culture-card-body">
+          <h3>Nomadic Heritage</h3>
+          <p>Much of the Somali Region's population maintains a pastoral nomadic lifestyle, moving with their camels and cattle across the vast semi-arid landscape. The Aqal Somali (portable thatched hut) symbolizes this freedom of spirit.</p>
+        </div>
+      </div>
+
+      <div class="culture-card wide" data-aos="fade-up" style="--delay:0.45s">
+        <div class="culture-card-img">
+          <img src="images/Somali traditional wedding Ethiopia.jpg" alt="Somali Wedding" />
+          <div class="card-overlay"></div>
+        </div>
+        <div class="culture-card-body">
+          <h3>Celebrations & Weddings</h3>
+          <p>Somali weddings in the Ogaden are grand multi-day celebrations involving the entire community. Women dress in brilliantly colored dirac garments and perform traditional dances, while men recite poetry and play traditional instruments. Henna art (niiko) adorns the bride's hands in intricate patterns. The wedding feast features Bariis (spiced rice), camel meat, and sweetened tea.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Local cultural documentary -->
+    <div class="video-container" data-aos="fade-up">
+      <div class="video-label">📽️ Cultural Views</div>
+      <video controls poster="images/Somali nomads camels Ethiopia.jpg">
+        <source src="videos/cultural.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <!-- YouTube documentary -->
+    <div class="video-container" data-aos="fade-up">
+      <div class="video-label">📽️ Cultural Documentary</div>
+      <video controls poster="images/somali men kamis.jpg">
+        <source src="videos/documentary.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CLOTHING SECTION ===== -->
+<section class="section" id="section-clothing">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-eyebrow">Elegance in Fabric</p>
+      <h2 class="section-title">Traditional Clothing</h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="clothing-intro">
+      <p>Somali traditional clothing is a stunning expression of identity — bold colors, flowing fabrics, and intricate embroidery tell stories of clan, occasion, and artistry.</p>
+    </div>
+
+    <div class="slideshow-container">
+      <div class="slideshow" id="clothingSlideshow">
+        <div class="slide active">
+          <div class="slide-img"><img src="images/Somali dirac dress colorful.jpg" alt="Dirac Dress" /></div>
+          <div class="slide-info">
+            <h3>Dirac</h3>
+            <p>The Dirac is a long, flowing dress worn by Somali women. Made from fine silk or cotton-silk blends, it comes in vibrant jewel tones — electric blue, deep crimson, emerald green — often paired with a guntiino shawl draped elegantly over one shoulder.</p>
+            <span class="slide-tag">Women's Wear</span>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-img"><img src="images/scurf.avif" alt="Shash Headscarf" /></div>
+          <div class="slide-info">
+            <h3>Guntiino & Shash</h3>
+            <p>The Guntiino is a traditional wrap worn during special occasions. The Shash is a colorful headscarf worn by women, often embroidered with gold thread along the borders, representing femininity and cultural pride.</p>
+            <span class="slide-tag">Accessories</span>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-img"><img src="images/somali men kamis.jpg" alt="Men Khamiis" /></div>
+          <div class="slide-info">
+            <h3>Macawiis & Khamiis</h3>
+            <p>Men traditionally wear a Macawiis (sarong-like wrap) with a white Khamiis (long shirt). For formal occasions, elders wear a traditional robe and a white turban, projecting dignity and wisdom.</p>
+            <span class="slide-tag">Men's Wear</span>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-img"><img src="images/somlia gold.jpg" alt="Gold Jewelry" /></div>
+          <div class="slide-info">
+            <h3>Gold Jewelry</h3>
+            <p>Gold necklaces, bangles, and earrings complete traditional attire, especially for brides. These pieces are passed down through generations and represent family wealth, status, and cultural heritage.</p>
+            <span class="slide-tag">Adornment</span>
+          </div>
+        </div>
+        <div class="slide">
+          <div class="slide-img"><img src="images/Somali traditional wedding Ethiopia.jpg" alt="Bridal Attire" /></div>
+          <div class="slide-info">
+            <h3>Bridal Attire & Henna</h3>
+            <p>Henna (Niiko) art adorns the bride's hands and feet for weddings and Eid celebrations, with intricate patterns unique to the Ogaden Somali tradition. The bride's dirac is usually gold or white, adorned with rich embroidery.</p>
+            <span class="slide-tag">Bridal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="slideshow-controls">
+        <button class="slide-btn" id="prevSlide">&#8592;</button>
+        <div class="slide-dots" id="slideDots"></div>
+        <button class="slide-btn" id="nextSlide">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOD SECTION ===== -->
+<section class="section" id="section-food">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-eyebrow">Flavors of the Ogaden</p>
+      <h2 class="section-title">Traditional Food</h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="food-grid">
+      <div class="food-card" data-aos="zoom-in">
+        <div class="food-img"><img src="images/Somali-Anjero-1.jpg" alt="Canjeero" /></div>
+        <div class="food-body">
+          <h3>🥞 Canjeero (Anjero)</h3>
+          <p class="food-desc">The staple of every Somali household — a spongy, slightly sour flatbread fermented from sorghum or corn flour. Served with tea, honey, or suqaar stew.</p>
+          <div class="food-tags"><span>🌾 Fermented</span><span>🍳 Breakfast</span><span>🤌 Staple</span></div>
+        </div>
+      </div>
+      <div class="food-card" data-aos="zoom-in" style="--delay:0.1s">
+        <div class="food-img"><img src="images/suqaar.png" alt="Suqaar" /></div>
+        <div class="food-body">
+          <h3>🥩 Suqaar</h3>
+          <p class="food-desc">Tender pieces of camel, goat, or beef sautéed with onions, peppers, tomatoes, cumin, and xawaash spice blend. Bursting with savory flavors.</p>
+          <div class="food-tags"><span>🐪 Camel</span><span>🌶️ Spiced</span><span>⚡ Quick Cook</span></div>
+        </div>
+      </div>
+      <div class="food-card" data-aos="zoom-in" style="--delay:0.2s">
+        <div class="food-img"><img src="images/spiced rice.webp" alt="Bariis" /></div>
+        <div class="food-body">
+          <h3>🍚 Bariis Iskukaris</h3>
+          <p class="food-desc">Fragrant spiced rice cooked with caramelized onions, banana, tomatoes, and xawaash — cardamom, cinnamon, cloves, and cumin. A celebration staple.</p>
+          <div class="food-tags"><span>🍌 Banana</span><span>🫚 Aromatic</span><span>🎉 Celebration</span></div>
+        </div>
+      </div>
+      <div class="food-card" data-aos="zoom-in" style="--delay:0.3s">
+        <div class="food-img"><img src="images/somali-shaah-spiced-tea.jpg" alt="Shaah Tea" /></div>
+        <div class="food-body">
+          <h3>☕ Shaah (Spiced Tea)</h3>
+          <p class="food-desc">Sweet black tea brewed with cardamom, cloves, cinnamon, and ginger. Sharing Shaah is an act of friendship and hospitality across the region.</p>
+          <div class="food-tags"><span>🫖 Daily Ritual</span><span>🌿 Spiced</span><span>🫂 Social</span></div>
+        </div>
+      </div>
+      <div class="food-card" data-aos="zoom-in" style="--delay:0.4s">
+        <div class="food-img"><img src="images/camel milk.webp" alt="Camel Milk" /></div>
+        <div class="food-body">
+          <h3>🐫 Camel Milk (Caano Geel)</h3>
+          <p class="food-desc">Fresh camel milk is a prized, nutrient-rich drink consumed daily. Richer in vitamins than cow's milk, it has healing properties and symbolizes prosperity.</p>
+          <div class="food-tags"><span>🥛 Superfood</span><span>💊 Medicinal</span><span>🌟 Prized</span></div>
+        </div>
+      </div>
+      <div class="food-card info-card" data-aos="zoom-in" style="--delay:0.5s">
+        <div class="food-info-icon">🌶️</div>
+        <div class="food-body">
+          <h3>Xawaash Spice Blend</h3>
+          <p class="food-desc">The secret soul of Somali cooking — a hand-ground blend of cardamom, cinnamon, cloves, cumin, coriander, and black pepper. Every family has their own recipe passed down through generations.</p>
+          <div class="food-tags"><span>🧄 Aromatic</span><span>👩‍🍳 Homemade</span><span>❤️ Heritage</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-container" data-aos="fade-up" style="margin-top:3rem;">
+      <div class="video-label">👩‍🍳 How to Make Canjeero (Anjero)</div>
+      <video controls poster="images/Somali-Anjero-1.jpg">
+        <source src="videos/anjero.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="video-container" data-aos="fade-up" style="margin-top:2rem;">
+      <div class="video-label">🥩 How to Make Suqaar</div>
+      <video controls poster="images/suqaar.png">
+        <source src="videos/saquaar.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MUSIC SECTION ===== -->
+<section class="section" id="section-music">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-eyebrow">Rhythm & Soul</p>
+      <h2 class="section-title">Music & Dance</h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="music-layout">
+      <div class="music-info">
+        <div class="music-feature">
+          <div class="music-icon">🥁</div>
+          <div>
+            <h3>Dhaanto</h3>
+            <p>The most iconic Somali dance from the Ogaden — an energetic, rhythmic group dance performed at celebrations. Dancers move in synchronized lines, clapping and chanting, with the beat of the gongoli drum.</p>
+          </div>
+        </div>
+        <div class="music-feature">
+          <div class="music-icon">🎵</div>
+          <div>
+            <h3>Heello (Love Songs)</h3>
+            <p>Melodic Somali songs expressing love, longing, and beauty. The poetic lyrics are rooted in classical oral tradition, performed with the oud string instrument and accompanied by the hees choir.</p>
+          </div>
+        </div>
+        <div class="music-feature">
+          <div class="music-icon">🎙️</div>
+          <div>
+            <h3>Buraanbur & Shirib</h3>
+            <p>Buraanbur is traditional women's poetry-song performed at weddings. Shirib is a competitive poetic exchange. Both are deeply embedded in Ogaden Somali cultural expression.</p>
+          </div>
+        </div>
+
+        <!-- Audio player -->
+        <div class="audio-player">
+          <div class="audio-track-info">
+            <div class="audio-disc" id="audioDisc">🎵</div>
+            <div>
+              <p class="track-name" id="trackName">Dhaanto Beat</p>
+              <p class="track-artist">Somali Traditional</p>
+            </div>
+          </div>
+          <div class="track-list">
+            <button class="track-item active" onclick="playTrack(0)">
+              <span class="track-num">01</span><span>DHANTO BEAT – Somali Dhaanto</span>
+            </button>
+            <button class="track-item" onclick="playTrack(1)">
+              <span class="track-num">02</span><span>Wild Africa – Traditional Instrumental</span>
+            </button>
+            <button class="track-item" onclick="playTrack(2)">
+              <span class="track-num">03</span><span>The Best Somali Singer</span>
+            </button>
+            <button class="track-item" onclick="playTrack(3)">
+              <span class="track-num">04</span><span>Arabian Nights – Desert Vibes</span>
+            </button>
+          </div>
+          <div class="audio-controls-row">
+            <button class="audio-ctrl-btn" id="musicPlayBtn" onclick="toggleMusicPlayer()">▶ Play</button>
+            <div class="audio-progress">
+              <div class="audio-bar"><div class="audio-fill" id="audioFill"></div></div>
+              <span class="audio-time" id="audioTimeEl">0:00</span>
+            </div>
+          </div>
+          <audio id="musicPlayer">
+            <source src="audio/DHANTO BEAT - SOMALI DHANTO.mp3" type="audio/mpeg" />
+          </audio>
+        </div>
+      </div>
+
+      <div class="music-player-area">
+        <div class="dhaanto-banner">
+          <img src="images/Dhaanto.jpeg" alt="Dhaanto Dance" />
+          <div class="dhaanto-label">🥁 Dhaanto – Soul of Ogaden</div>
+          <div class="music-bars-overlay">
+            <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+            <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+            <div class="bar"></div><div class="bar"></div>
+          </div>
+        </div>
+
+        <div class="dance-videos-grid">
+          <div class="video-container small-video">
+            <div class="video-label">💃 Dance Performance 1</div>
+            <video controls><source src="videos/dance1.mp4" type="video/mp4" /></video>
+          </div>
+          <div class="video-container small-video">
+            <div class="video-label">💃 Dance Performance 2</div>
+            <video controls><source src="videos/dance2.mp4" type="video/mp4" /></video>
+          </div>
+          <div class="video-container small-video" style="grid-column:span 2;">
+            <div class="video-label">🎭 Dance Performance 3 (Full)</div>
+            <video controls><source src="videos/dance3.mp4" type="video/mp4" /></video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PLACES SECTION ===== -->
+<section class="section" id="section-places">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-eyebrow">Discover the Region</p>
+      <h2 class="section-title">Places to Visit</h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="places-grid">
+      <div class="place-card featured" data-aos="fade-up">
+        <div class="place-img">
+          <img src="images/jijiga city.jpg" alt="Jigjiga City" />
+          <div class="place-badge">Capital City</div>
+        </div>
+        <div class="place-body">
+          <h3>Jigjiga</h3>
+          <p class="place-subtitle">Capital of the Somali Region</p>
+          <p>A dynamic, fast-growing city blending old and new. Home to Jigjiga University, bustling camel markets, and the iconic Grand Mosque — the administrative and cultural heart of the Ogaden.</p>
+          <div class="place-highlights">
+            <span>🕌 Grand Mosque</span><span>🐪 Camel Market</span>
+            <span>🎓 University</span><span>🏪 Sheikh Ibrahim Market</span>
+          </div>
+          <div class="place-video">
+            <div class="video-label">🎬 Jigjiga City Tour</div>
+            <video controls poster="images/jijiga city.jpg">
+              <source src="videos/jijiga city.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card" data-aos="fade-up" style="--delay:0.15s">
+        <div class="place-img">
+          <img src="images/River_Ogden_and_Irwell_at_Irwell_Vale.jpg" alt="River" />
+          <div class="place-badge">Historic Town</div>
+        </div>
+        <div class="place-body">
+          <h3>Kebri Dehar</h3>
+          <p class="place-subtitle">Gateway to the Ogaden Lowlands</p>
+          <p>A historic town along the Fafen River, known for its rich pastoral landscape, traditional markets, and deep-rooted clan heritage. An important trading hub of the Ogaden.</p>
+          <div class="place-highlights">
+            <span>🏞️ Fafen River</span><span>🛖 Traditional Markets</span><span>🐐 Pastoral Lands</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card" data-aos="fade-up" style="--delay:0.3s">
+        <div class="place-img">
+          <img src="images/shinile.jpg" alt="Shinile" />
+          <div class="place-badge">Scenic Zone</div>
+        </div>
+        <div class="place-body">
+          <h3>Shinile</h3>
+          <p class="place-subtitle">Land of Rugged Beauty</p>
+          <p>Where Ethiopia's dramatic Rift Valley landscapes meet Somali cultural heritage. The Shinile Wildlife Reserve is home to oryx, wild donkeys, and diverse birdlife.</p>
+          <div class="place-highlights">
+            <span>🦒 Wildlife Reserve</span><span>⛰️ Rift Valley</span><span>🌅 Scenic Landscapes</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card" data-aos="fade-up" style="--delay:0.45s">
+        <div class="place-img">
+          <img src="images/Dhagaxbuur_Mosque.jpg" alt="Degehabur Mosque" />
+          <div class="place-badge">Cultural Gem</div>
+        </div>
+        <div class="place-body">
+          <h3>Degehabur (Dhagaxbuur)</h3>
+          <p class="place-subtitle">Heart of Ogaden Heritage</p>
+          <p>Carries immense historical significance for the Somali people. Its ancient mosques, oral history archives, and role in Somali cultural movements make it a profound destination.</p>
+          <div class="place-highlights">
+            <span>📜 Historical Site</span><span>🕌 Ancient Mosques</span><span>🧓 Oral Traditions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-card landscape-card" data-aos="fade-up" style="--delay:0.55s">
+        <div class="place-img landscape-img">
+          <img src="images/ogaden.jpg" alt="Ogaden Landscape" />
+          <div class="place-badge">The Landscape</div>
+          <div class="place-img-caption">The Vast Ogaden — Ethiopia's Eastern Frontier</div>
+        </div>
+      </div>
+      <div class="place-card landscape-card" data-aos="fade-up" style="--delay:0.55s">
+        <div class="place-img landscape-img">
+          <img src="images/shebele1.jpg" alt="Ogaden Landscape" />
+          <div class="place-badge">The Resort</div>
+          <div class="place-img-caption">The Shabeely Resort (also spelled Shebele) is a 385-hectare tourism complex located 29 kilometers from Jigjiga in Ethiopia's Somali Region</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY SECTION ===== -->
+<section class="section" id="section-gallery">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-eyebrow">Visual Stories</p>
+      <h2 class="section-title">Photo Gallery</h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" onclick="openLightbox(0)"><img src="images/ogaden.jpg" alt="Ogaden" loading="lazy"/><div class="gallery-overlay"><span>The Ogaden</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(1)"><img src="images/cultural gathering.jpg" alt="Cultural Gathering" loading="lazy"/><div class="gallery-overlay"><span>Cultural Gathering</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(2)"><img src="images/Dhaanto.jpeg" alt="Dhaanto Dance" loading="lazy"/><div class="gallery-overlay"><span>Dhaanto Dance</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(3)"><img src="images/jijiga city.jpg" alt="Jigjiga City" loading="lazy"/><div class="gallery-overlay"><span>Jigjiga City</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(4)"><img src="images/Somali dirac dress colorful.jpg" alt="Dirac Dress" loading="lazy"/><div class="gallery-overlay"><span>Dirac Dress</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(5)"><img src="images/Somali nomads camels Ethiopia.jpg" alt="Nomads" loading="lazy"/><div class="gallery-overlay"><span>Nomadic Life</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(6)"><img src="images/Somali traditional wedding Ethiopia.jpg" alt="Wedding" loading="lazy"/><div class="gallery-overlay"><span>Traditional Wedding</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(7)"><img src="images/Somali-Anjero-1.jpg" alt="Anjero" loading="lazy"/><div class="gallery-overlay"><span>Canjeero</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(8)"><img src="images/suqaar.png" alt="Suqaar" loading="lazy"/><div class="gallery-overlay"><span>Suqaar</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(9)"><img src="images/spiced rice.webp" alt="Spiced Rice" loading="lazy"/><div class="gallery-overlay"><span>Bariis Iskukaris</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(10)"><img src="images/somali-shaah-spiced-tea.jpg" alt="Tea" loading="lazy"/><div class="gallery-overlay"><span>Shaah Tea</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(11)"><img src="images/camel milk.webp" alt="Camel Milk" loading="lazy"/><div class="gallery-overlay"><span>Camel Milk</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(12)"><img src="images/somali men kamis.jpg" alt="Khamiis" loading="lazy"/><div class="gallery-overlay"><span>Men's Khamiis</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(13)"><img src="images/somlia gold.jpg" alt="Gold Jewelry" loading="lazy"/><div class="gallery-overlay"><span>Gold Jewelry</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(14)"><img src="images/shinile.jpg" alt="Shinile" loading="lazy"/><div class="gallery-overlay"><span>Shinile Zone</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(15)"><img src="images/Dhagaxbuur_Mosque.jpg" alt="Mosque" loading="lazy"/><div class="gallery-overlay"><span>Dhagaxbuur Mosque</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(16)"><img src="images/poats.jpg" alt="Poets" loading="lazy"/><div class="gallery-overlay"><span>Somali Poets</span></div></div>
+      <div class="gallery-item" onclick="openLightbox(17)"><img src="images/scurf.avif" alt="Shash" loading="lazy"/><div class="gallery-overlay"><span>Traditional Shash</span></div></div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <button class="lightbox-nav prev" onclick="event.stopPropagation(); lightboxNav(-1)">❮</button>
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox-nav next" onclick="event.stopPropagation(); lightboxNav(1)">❯</button>
+  </div>
+</section>
+
+<!-- ===== QUIZ SECTION ===== -->
+<section class="section" id="section-quiz">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-eyebrow">Test Your Knowledge</p>
+      <h2 class="section-title">Cultural Quiz</h2>
+      <div class="title-line"></div>
+    </div>
+    <div class="quiz-container" id="quizContainer">
+      <div class="quiz-intro" id="quizIntro">
+        <div class="quiz-intro-icon">🧠</div>
+        <h3>How much do you know?</h3>
+        <p>Take this quiz to test your knowledge of Ethiopia's Somali Region culture, traditions, food, and places.</p>
+        <div class="quiz-meta">
+          <span>📝 7 Questions</span><span>⏱️ No Time Limit</span><span>🏆 Score Tracked</span>
+        </div>
+        <button class="btn-primary" onclick="startQuiz()">Start Quiz</button>
+      </div>
+      <div class="quiz-game" id="quizGame" style="display:none;">
+        <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+        <div class="quiz-progress-label">Question <span id="currentQ">1</span> of <span id="totalQ">7</span></div>
+        <div class="quiz-question-box">
+          <div class="quiz-q-num" id="qNum">Q1</div>
+          <h3 class="quiz-question" id="quizQuestion"></h3>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+        </div>
+        <button class="btn-primary" id="nextBtn" onclick="nextQuestion()" style="display:none;">Next →</button>
+      </div>
+      <div class="quiz-result" id="quizResult" style="display:none;">
+        <div class="result-icon" id="resultIcon">🏆</div>
+        <h3 id="resultTitle">Excellent!</h3>
+        <div class="result-score"><span id="scoreNum">0</span><span class="result-of">/7</span></div>
+        <p id="resultMessage"></p>
+        <div class="result-breakdown" id="resultBreakdown"></div>
+        <div class="result-actions">
+          <button class="btn-primary" onclick="restartQuiz()">Try Again</button>
+          <button class="btn-ghost" onclick="navigateTo('home')">Go Home</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section class="section" id="section-about">
+  <div class="section-inner">
+    <div class="section-header">
+      <p class="section-eyebrow">The Project</p>
+      <h2 class="section-title">About Ogaden Gaar</h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="about-layout">
+      <div class="about-hero-img">
+        <img src="images/ogaden.jpg" alt="The Ogaden" />
+        <div class="about-img-caption">The Ogaden — Ethiopia's Somali Region</div>
+      </div>
+      <div class="about-content">
+        <div class="about-card">
+          <h3>🎯 Our Mission</h3>
+          <p>Ogaden Gaar is a digital cultural showcase dedicated to preserving, celebrating, and sharing the rich heritage of Ethiopia's Somali Region with the world. Through interactive media, photography, music, and storytelling, we bring the Ogaden's living culture to global audiences.</p>
+        </div>
+        <div class="about-card">
+          <h3>🌍 The Somali Region</h3>
+          <p>The Somali Regional State (Kilil 5) is Ethiopia's largest regional state by area, covering over 350,000 km². It borders Somalia, Djibouti, and Kenya, home to over 5 million people who proudly maintain pastoral traditions alongside modern life.</p>
+        </div>
+        <div class="about-card">
+          <h3>📚 Cultural Preservation</h3>
+          <p>With globalization threatening oral traditions worldwide, projects like Ogaden Gaar serve as digital archives — ensuring that Maanso poetry, Dhaanto dance, Xeer law, and culinary traditions are not lost but celebrated and passed on to future generations.</p>
+        </div>
+
+        <div class="developer-card">
+          <div class="dev-avatar">👨‍💻</div>
+          <div class="dev-info">
+            <h4>Developed by</h4>
+            <p class="dev-name">Amanuel Desta</p>
+            <p class="dev-role">Frontend Developer &amp; Multimedia Designer</p>
+            <p class="dev-note">Passionate about technology, culture, and the intersection of both. Built with ❤️ to honor the Somali Region's heritage.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-star">☽</span><span>Ogaden Gaar</span></div>
+        <p class="footer-tagline">Celebrating the rich heritage of Ethiopia's Somali Region</p>
+      </div>
+      <div class="footer-nav">
+        <h5>Explore</h5>
+        <a href="#" onclick="navigateTo('home')">Home</a>
+        <a href="#" onclick="navigateTo('culture')">Culture</a>
+        <a href="#" onclick="navigateTo('clothing')">Clothing</a>
+        <a href="#" onclick="navigateTo('food')">Food</a>
+        <a href="#" onclick="navigateTo('music')">Music &amp; Dance</a>
+        <a href="#" onclick="navigateTo('places')">Places</a>
+        <a href="#" onclick="navigateTo('gallery')">Gallery</a>
+        <a href="#" onclick="navigateTo('quiz')">Quiz</a>
+        <a href="#" onclick="navigateTo('about')">About</a>
+      </div>
+      <div class="footer-info">
+        <h5>Location</h5>
+        <p>🇪🇹 Somali Regional State, Ethiopia</p>
+        <p>🏙️ Jigjiga · Kebri Dehar · Shinile</p>
+        <p>🌐 Cultural Heritage Project · 2026</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 <strong>Ogaden Gaar</strong> · Developed by <strong>Amanuel Desta</strong> · All Rights Reserved</p>
+      <p class="footer-sub">Made with ❤️ to preserve and celebrate the culture of Ethiopia's Somali Region · No part of this project may be reproduced without permission.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
